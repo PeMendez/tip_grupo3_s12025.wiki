@@ -7,7 +7,7 @@ Establecer una comunicación bidireccional entre dispositivos y la aplicación. 
 
 ### Descripción del caso de uso
 - El usuario puede ver en la aplicación ciertos dispositivos y su información.
-- Se abre una ventana, y esto es detectado por un sensor. 
+- Se abre una puerta/ventana, y esto es detectado por un sensor. 
 - El sensor envía un mensaje para notificar de este evento, mediante un tópico MQTT ej: `unq/sensor`.
 - La API está suscrita al tópico y recibe el mensaje. Se actualiza el estado del sensor.
 - El frontend se actualiza via websocket y muestra una notificación "push". A su vez envía un mensaje para disparar el encendido de una luz.
