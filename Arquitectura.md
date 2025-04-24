@@ -10,3 +10,6 @@ La API se comunicará con los dispositivos a través de protocolo MQTT. El front
 
 ### Hardware:
  - ESP32, código c++ (arduino) 
+
+# Diagrama de arquitectura
+![NeoHub drawio](https://github.com/user-attachments/assets/843eb2d5-3686-4c9e-9713-b10c37111516)
