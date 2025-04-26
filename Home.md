@@ -5,4 +5,4 @@
 Es una aplicación que permite controlar dispositivos hogareños para simplificar tareas cotidianas, como también gestionar la seguridad del hogar.
 
 ## Objetivo
-Integrar el control luminarias, sensores, cámaras, y otros electrodomésticos y aparatos en un solo lugar.
+Integrar el control de luminarias, sensores, cámaras, y otros electrodomésticos y aparatos en un solo lugar.
