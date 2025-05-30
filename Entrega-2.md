@@ -13,8 +13,8 @@ En esta iteración, nos enfocamos en optimizar la experiencia del usuario, con e
   * Se corrigieron errores y se optimizó la comunicación con dispositivos mediante MQTT.
 
 * Ver estado de dispositivos:
- * Las actualizaciones de estado ahora se muestran únicamente si el dispositivo confirma la recepción de los comandos enviados.
- * Se incorporó la capacidad para que los dispositivos envíen un acknowledgment, aunque su uso aún no está implementado.
+  * Las actualizaciones de estado ahora se muestran únicamente si el dispositivo confirma la recepción de los comandos enviados.
+  * Se incorporó la capacidad para que los dispositivos envíen un acknowledgment, aunque su uso aún no está implementado.
 
 * Agregar/quitar reglas:
   * Se habilitó la opción de eliminar reglas existentes.
