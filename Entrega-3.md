@@ -10,7 +10,7 @@ En esta iteración, se centró el esfuerzo en cerrar las funcionalidades que ya 
 
 * Acknowledgement (ACK) de dispositivos: Además del estado del dispositivo a nivel control del mismo, se tiene ahora una indicación visual de cuando el dispositivo tiene conexión con la aplicación o si la ha perdido. 
 
-* Notificaciones PUSH: La API puede enviar notificaciones de tipo PUSH al navegador, se recibirán aunque no se esté visualizando ni se tenga abierta la página de la apliación. 
+* Notificaciones PUSH: La API puede enviar notificaciones de tipo PUSH al navegador, se recibirán aunque no se esté visualizando ni se tenga abierta la página de la aplicación. Con esto, el usuario puede conocer instantáneamente algún cambio crítico o de interés en ciertos dispositivos.
 
 * Role-Based Access Control (RBAC): 
   - Un usuario al registrarse decidirá si crear su propio hogar (del que será administrador) o unirse a un hogar existente, ya creado por otro usuario.
