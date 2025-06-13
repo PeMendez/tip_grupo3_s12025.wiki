@@ -3,7 +3,8 @@
 En esta iteración, se centró el esfuerzo en cerrar las funcionalidades que ya se tenían y comenzar con otras nuevas. La mejora principal que se encara en este punto es el permitir que los usuarios compartan hogar y dispositivos. Además en un futuro se desea poder gestionar permisos sobre dispositivos. 
 
 ## Diagrama de casos de uso.
-<ya casi esta terminado>
+
+![DiagramaCasosDeUsoEntrega3 drawio](https://github.com/user-attachments/assets/1dfaf6e5-9a08-4016-8743-e9b950c3adcd)
 
 ## Mejoras implementadas
 
