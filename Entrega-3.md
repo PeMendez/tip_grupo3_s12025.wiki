@@ -1,10 +1,15 @@
 # Entrega número 3 - 14/6/25
 
-En esta iteración, nos enfocamos .... El objetivo principal fue ....
+En esta iteración, se centró el esfuerzo en cerrar las funcionalidades que ya se tenían y comenzar con otras nuevas. La mejora principal que se encara en este punto es el permitir que los usuarios compartan hogar y dispositivos. Además en un futuro se desea poder gestionar permisos sobre dispositivos. 
 
 ## Diagrama de casos de uso.
+<ya casi esta terminado>
 
 ## Mejoras implementadas
 
-* 
-* 
+* Acknowledgement (ACK) de dispositivos: Además del estado del dispositivo a nivel control del mismo, se tiene ahora una indicación visual de cuando el dispositivo tiene conexión con la aplicación o si la ha perdido. 
+* Notificaciones PUSH: La API puede enviar notificaciones de tipo PUSH al navegador, se recibirán aunque no se esté visualizando ni se tenga abierta la página de la apliación. 
+* Role-Based Access Control (RBAC): 
+  - Un usuario al registrarse decidirá si crear su propio hogar (del que será administrador) o unirse a un hogar existente, ya creado por otro usuario.
+  - Al conectar un nuevo dispositivo, el usuario que lo configure por primera vez pasara a ser su propietario. 
+  - El propietario de un dispositivo puede decidir si es visible para el resto de los usuarios o no. (Aún no implementado) 
