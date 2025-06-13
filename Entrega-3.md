@@ -2,7 +2,7 @@
 
 En esta iteración, se centró el esfuerzo en cerrar las funcionalidades que ya se tenían y comenzar con otras nuevas. La mejora principal que se encara en este punto es el permitir que los usuarios compartan hogar y dispositivos. Además en un futuro se desea poder gestionar permisos sobre dispositivos. 
 
-## Diagrama de casos de uso.
+## Diagrama de casos de uso
 
 ![DiagramaCasosDeUsoEntrega3 drawio](https://github.com/user-attachments/assets/1dfaf6e5-9a08-4016-8743-e9b950c3adcd)
 
@@ -13,6 +13,6 @@ En esta iteración, se centró el esfuerzo en cerrar las funcionalidades que ya 
 * **Notificaciones PUSH**: La API puede enviar notificaciones de tipo PUSH al navegador, se recibirán aunque no se esté visualizando ni se tenga abierta la página de la aplicación. Con esto, el usuario puede conocer instantáneamente algún cambio crítico o de interés en ciertos dispositivos.
 
 * **Role-Based Access Control (RBAC)**: 
-  - Un usuario al registrarse decidirá si crear su propio hogar (del que será administrador) o unirse a un hogar existente, ya creado por otro usuario.
-  - Al conectar un nuevo dispositivo, el usuario que lo configure por primera vez pasara a ser su propietario. 
+  - Un usuario, al registrarse, decidirá si crear su propio hogar (del que será administrador) o unirse a un hogar existente, ya creado por otro usuario.
+  - Al conectar un nuevo dispositivo, el usuario que lo configure por primera vez pasará a ser su propietario. 
   - El propietario de un dispositivo puede decidir si es visible para el resto de los usuarios o no. (Aún no implementado) 
