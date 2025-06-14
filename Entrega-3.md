@@ -4,7 +4,8 @@ En esta iteración, se centró el esfuerzo en cerrar las funcionalidades que ya 
 
 ## Diagrama de casos de uso
 
-![DiagramaCasosDeUsoEntrega3 drawio](https://github.com/user-attachments/assets/1dfaf6e5-9a08-4016-8743-e9b950c3adcd)
+![DiagramaCasosDeUsoEntrega3 drawio](https://github.com/user-attachments/assets/cccd614c-a1ff-41d7-953a-58a69cd29f2a)
+
 
 ## Mejoras implementadas
 
