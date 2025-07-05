@@ -1,4 +1,4 @@
-# Entrega número 4 - 4/7/25
+# Entrega número 4 - 26/6/25
 
 En esta entrega, se completó el acceso basado en roles, y se prepara la demostración.
 ## Diagrama de casos de uso
